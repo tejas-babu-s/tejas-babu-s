@@ -8,6 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tejas-babu-s-9913b828a)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tejas-babu-s)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muse.ai/s/portfolio-website-xha79gyxhxbdxxxh/0eyzOUYXlhOJOXe3UXOuyaOKNvO5Z6RHBYJYxaHLGWE)
 
 ### 📍 Bangalore, India &nbsp;·&nbsp; 🌍 Open to remote &nbsp;·&nbsp; ⏳ Notice period: 15 days
 
