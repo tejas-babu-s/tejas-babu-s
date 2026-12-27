@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Tejas Babu S
 
-<!--
-**tejas-babu-s/tejas-babu-s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Project Coordinator | PMO | Agile Scrum Master**
 
-Here are some ideas to get you started:
+- 3 years of experience as a Project Coordinator
+- Coordinated 200+ IT and web projects
+- Tools: Jira, ClickUp, Smartsheet
+- Scrum certification (2025)
+- Based in Bangalore, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Looking for
+
+Project Coordinator / PMO roles in Bangalore or remote.
+
+- Notice period: 15 days
+- LinkedIn: https://www.linkedin.com/in/tejas-babu-s-9913b828a
